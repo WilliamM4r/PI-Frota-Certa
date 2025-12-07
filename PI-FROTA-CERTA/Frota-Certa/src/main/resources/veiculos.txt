@@ -1,0 +1,4 @@
+1;ABC1A23;Volkswagen;Gol;2015;true
+2;XYZ9B88;Fiat;Palio;2012;true
+3;JKL3C44;Ford;Fiesta;2010;false
+4;MNO7D55;Chevrolet;Onix;2020;true
