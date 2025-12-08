@@ -22,7 +22,6 @@ public class TipoDespesaController {
         } else {
             this.tiposDespesa = new ArrayList<>();
 
-            // Tipos padrão iniciais
             tiposDespesa.add(new TipoDespesa(1, "Combustível"));
             tiposDespesa.add(new TipoDespesa(2, "Manutenção Mecânica"));
             tiposDespesa.add(new TipoDespesa(3, "IPVA / Taxas"));
